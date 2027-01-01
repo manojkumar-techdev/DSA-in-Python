@@ -29,3 +29,16 @@ i = 0
 while i <= n:
     print(i, end=" ")
     i += 1
+
+
+# Multiplication table problem
+# Problem set - Given a number n, print the multiplication table from 1 to 10 for n 
+# Print result in a single line, separated by spaces.
+
+n = int(input())
+
+i = 1
+
+while i <= 10:
+    print(n * i, end=" ")
+    i += 1
